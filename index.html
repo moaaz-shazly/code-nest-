@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn HTML & CSS from scratch — bilingual tutorial in English and Arabic">
+    <title>CodeNest — Learn HTML & CSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
+</head>
+<body data-lang="en">
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">{ &lt;/&gt; }</span>
+                <span class="logo-text" data-en="CodeNest" data-ar="كود نيست">CodeNest</span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="lessons.html" class="nav-link" data-en="Lessons" data-ar="الدروس">Lessons</a></li>
+                <li><a href="exercises.html" class="nav-link" data-en="Exercises" data-ar="تمارين">Exercises</a></li>
+                <li><a href="#about" class="nav-link" data-en="About" data-ar="حول">About</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                    <span class="lang-active">EN</span>
+                    <span class="lang-divider">/</span>
+                    <span class="lang-other">ع</span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="hero-badge" data-en="✨ Start your web dev journey" data-ar="✨ ابدأ رحلتك في تطوير الويب">✨ Start your web dev journey</span>
+            <h1 class="hero-title">
+                <span data-en="Learn" data-ar="تعلم">Learn</span>
+                <span class="gradient-text" data-en="HTML & CSS" data-ar="HTML و CSS">HTML & CSS</span><br>
+                <span data-en="the right way." data-ar="بالطريقة الصحيحة.">the right way.</span>
+            </h1>
+            <p class="hero-subtitle" data-en="A free, beginner-friendly tutorial with hands-on examples, beautiful design, and explanations in both English and Arabic." data-ar="دروس مجانية للمبتدئين مع أمثلة تفاعلية وتصميم جميل وشروحات بالإنجليزية والعربية.">A free, beginner-friendly tutorial with hands-on examples, beautiful design, and explanations in both English and Arabic.</p>
+            <div class="hero-actions">
+                <a href="lessons.html" class="btn btn-primary">
+                    <span data-en="Start Learning" data-ar="ابدأ التعلم">Start Learning</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#features" class="btn btn-ghost">
+                    <span data-en="Explore Features" data-ar="استكشف المزايا">Explore Features</span>
+                </a>
+            </div>
+
+            <!-- Live Code Preview -->
+            <div class="hero-code">
+                <div class="code-window">
+                    <div class="code-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-lang" data-en="index.html" data-ar="index.html">index.html</span>
+                    </div>
+                    <pre class="code-content"><code><span class="tag">&lt;!DOCTYPE html&gt;</span>
+<span class="tag">&lt;html&gt;</span>
+  <span class="tag">&lt;body&gt;</span>
+    <span class="tag">&lt;h1&gt;</span><span class="text">Hello, World!</span><span class="tag">&lt;/h1&gt;</span>
+    <span class="tag">&lt;p&gt;</span><span class="text">My first web page.</span><span class="tag">&lt;/p&gt;</span>
+  <span class="tag">&lt;/body&gt;</span>
+<span class="tag">&lt;/html&gt;</span></code></pre>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag" data-en="WHY US" data-ar="لماذا نحن">WHY US</span>
+                <h2 class="section-title" data-en="Everything you need to start" data-ar="كل ما تحتاجه للبدء">Everything you need to start</h2>
+                <p class="section-sub" data-en="Carefully crafted lessons that build on each other, with examples you can run instantly." data-ar="دروس مصممة بعناية تتراكم على بعضها البعض، مع أمثلة يمكنك تشغيلها فوراً.">Carefully crafted lessons that build on each other, with examples you can run instantly.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon" style="--c1:#6366f1;--c2:#a855f7">📚</div>
+                    <h3 data-en="Step-by-step lessons" data-ar="دروس خطوة بخطوة">Step-by-step lessons</h3>
+                    <p data-en="From your first HTML tag to responsive layouts — explained simply." data-ar="من أول وسم HTML إلى التصاميم المتجاوبة — بشرح بسيط.">From your first HTML tag to responsive layouts — explained simply.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" style="--c1:#ec4899;--c2:#f43f5e">🎨</div>
+                    <h3 data-en="Hands-on examples" data-ar="أمثلة تفاعلية">Hands-on examples</h3>
+                    <p data-en="See the code, run the code, change the code. Learning by doing." data-ar="شاهد الكود، شغّله، غيّره. تعلّم بالممارسة.">See the code, run the code, change the code. Learning by doing.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" style="--c1:#10b981;--c2:#22d3ee">🌍</div>
+                    <h3 data-en="Bilingual support" data-ar="دعم ثنائي اللغة">Bilingual support</h3>
+                    <p data-en="Switch instantly between English and Arabic — including full RTL layout." data-ar="بدّل فوراً بين الإنجليزية والعربية — مع دعم كامل لاتجاه RTL.">Switch instantly between English and Arabic — including full RTL layout.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" style="--c1:#f59e0b;--c2:#ef4444">⚡</div>
+                    <h3 data-en="Modern best practices" data-ar="أفضل الممارسات الحديثة">Modern best practices</h3>
+                    <p data-en="Semantic HTML, Flexbox, Grid, accessibility, and clean CSS." data-ar="HTML دلالي، Flexbox، Grid، إمكانية وصول، وCSS نظيف.">Semantic HTML, Flexbox, Grid, accessibility, and clean CSS.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" style="--c1:#06b6d4;--c2:#3b82f6">📱</div>
+                    <h3 data-en="Responsive from day one" data-ar="متجاوب من البداية">Responsive from day one</h3>
+                    <p data-en="Build sites that look great on phones, tablets, and desktops." data-ar="ابنِ مواقع تبدو رائعة على الجوّال والحاسوب.">Build sites that look great on phones, tablets, and desktops.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon" style="--c1:#8b5cf6;--c2:#6366f1">🆓</div>
+                    <h3 data-en="100% free forever" data-ar="مجاني تماماً للأبد">100% free forever</h3>
+                    <p data-en="No sign-ups, no paywalls — just open and start learning." data-ar="بدون تسجيل أو اشتراك — فقط افتح وابدأ التعلّم.">No sign-ups, no paywalls — just open and start learning.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Path -->
+    <section class="path">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag" data-en="LEARNING PATH" data-ar="مسار التعلّم">LEARNING PATH</span>
+                <h2 class="section-title" data-en="Your journey from zero to hero" data-ar="رحلتك من الصفر إلى الاحتراف">Your journey from zero to hero</h2>
+            </div>
+
+            <div class="path-grid">
+                <a href="html-basics.html" class="path-card">
+                    <div class="path-step">01</div>
+                    <div class="path-body">
+                        <h3 data-en="HTML Basics" data-ar="أساسيات HTML">HTML Basics</h3>
+                        <p data-en="Elements, tags, attributes, semantic structure." data-ar="العناصر، الوسوم، الخصائص، البنية الدلالية.">Elements, tags, attributes, semantic structure.</p>
+                        <span class="path-meta" data-en="6 lessons · 45 min" data-ar="6 دروس · 45 دقيقة">6 lessons · 45 min</span>
+                    </div>
+                    <div class="path-arrow">→</div>
+                </a>
+
+                <a href="css-basics.html" class="path-card">
+                    <div class="path-step">02</div>
+                    <div class="path-body">
+                        <h3 data-en="CSS Basics" data-ar="أساسيات CSS">CSS Basics</h3>
+                        <p data-en="Selectors, colors, typography, the box model." data-ar="المحددات، الألوان، الخطوط، نموذج الصندوق.">Selectors, colors, typography, the box model.</p>
+                        <span class="path-meta" data-en="6 lessons · 60 min" data-ar="6 دروس · 60 دقيقة">6 lessons · 60 min</span>
+                    </div>
+                    <div class="path-arrow">→</div>
+                </a>
+
+                <a href="css-styling.html" class="path-card">
+                    <div class="path-step">03</div>
+                    <div class="path-body">
+                        <h3 data-en="Styling & Effects" data-ar="التنسيق والتأثيرات">Styling & Effects</h3>
+                        <p data-en="Shadows, gradients, transforms, animations." data-ar="الظلال، التدرجات، التحويلات، الحركات.">Shadows, gradients, transforms, animations.</p>
+                        <span class="path-meta" data-en="5 lessons · 50 min" data-ar="5 دروس · 50 دقيقة">5 lessons · 50 min</span>
+                    </div>
+                    <div class="path-arrow">→</div>
+                </a>
+
+                <a href="css-layout.html" class="path-card">
+                    <div class="path-step">04</div>
+                    <div class="path-body">
+                        <h3 data-en="Layout: Flexbox & Grid" data-ar="التخطيط: Flexbox و Grid">Layout: Flexbox & Grid</h3>
+                        <p data-en="Build modern, flexible layouts with confidence." data-ar="ابنِ تصاميم حديثة ومرنة بثقة.">Build modern, flexible layouts with confidence.</p>
+                        <span class="path-meta" data-en="4 lessons · 55 min" data-ar="4 دروس · 55 دقيقة">4 lessons · 55 min</span>
+                    </div>
+                    <div class="path-arrow">→</div>
+                </a>
+
+                <a href="css-responsive.html" class="path-card">
+                    <div class="path-step">05</div>
+                    <div class="path-body">
+                        <h3 data-en="Responsive Design" data-ar="التصميم المتجاوب">Responsive Design</h3>
+                        <p data-en="Media queries, mobile-first, fluid typography." data-ar="استعلامات الوسائط، الجوّال أولاً، خطوط مرنة.">Media queries, mobile-first, fluid typography.</p>
+                        <span class="path-meta" data-en="3 lessons · 35 min" data-ar="3 دروس · 35 دقيقة">3 lessons · 35 min</span>
+                    </div>
+                    <div class="path-arrow">→</div>
+                </a>
+
+                <a href="exercises.html" class="path-card path-final">
+                    <div class="path-step">06</div>
+                    <div class="path-body">
+                        <h3 data-en="Practice & Build" data-ar="تدرّب وابنِ">Practice & Build</h3>
+                        <p data-en="Real projects: a portfolio, a landing page, a card component." data-ar="مشاريع حقيقية: صفحة أعمال، صفحة هبوط، مكوّن بطاقة.">Real projects: a portfolio, a landing page, a card component.</p>
+                        <span class="path-meta" data-en="Hands-on" data-ar="تطبيقي">Hands-on</span>
+                    </div>
+                    <div class="path-arrow">→</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-num" data-count="24">0</div>
+                    <div class="stat-label" data-en="Lessons" data-ar="درس">Lessons</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num" data-count="120">0</div>
+                    <div class="stat-label" data-en="Live Examples" data-ar="مثال حي">Live Examples</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num" data-count="2">0</div>
+                    <div class="stat-label" data-en="Languages" data-ar="لغتان">Languages</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num" data-count="100">0</div>
+                    <div class="stat-label" data-en="% Free" data-ar="٪ مجاني">% Free</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-card">
+                <h2 data-en="Ready to build your first website?" data-ar="مستعد لبناء أول موقع لك؟">Ready to build your first website?</h2>
+                <p data-en="It only takes a minute to get started. No accounts, no setup." data-ar="يستغرق البدء دقيقة واحدة فقط. لا حسابات، لا إعداد.">It only takes a minute to get started. No accounts, no setup.</p>
+                <a href="html-basics.html" class="btn btn-primary btn-lg" data-en="Begin Lesson 1 →" data-ar="ابدأ الدرس 1 ←">Begin Lesson 1 →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="about">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="nav-logo">
+                    <span class="logo-icon">{ &lt;/&gt; }</span>
+                    <span class="logo-text" data-en="CodeNest" data-ar="كود نيست">CodeNest</span>
+                </div>
+                <p data-en="A friendly home for beginners learning HTML & CSS." data-ar="مكان ودود للمبتدئين لتعلّم HTML و CSS.">A friendly home for beginners learning HTML & CSS.</p>
+            </div>
+            <div>
+                <h4 data-en="Learn" data-ar="تعلّم">Learn</h4>
+                <ul>
+                    <li><a href="html-basics.html" data-en="HTML Basics" data-ar="أساسيات HTML">HTML Basics</a></li>
+                    <li><a href="css-basics.html" data-en="CSS Basics" data-ar="أساسيات CSS">CSS Basics</a></li>
+                    <li><a href="css-layout.html" data-en="Layout" data-ar="التخطيط">Layout</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 data-en="Practice" data-ar="تدرّب">Practice</h4>
+                <ul>
+                    <li><a href="exercises.html" data-en="Exercises" data-ar="تمارين">Exercises</a></li>
+                    <li><a href="#" data-en="Examples" data-ar="أمثلة">Examples</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 data-en="Resources" data-ar="موارد">Resources</h4>
+                <ul>
+                    <li><a href="#" data-en="Cheatsheet" data-ar="ورقة مرجعية">Cheatsheet</a></li>
+                    <li><a href="#" data-en="Glossary" data-ar="قاموس">Glossary</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p data-en="© 2026 CodeNest. Built with care for learners." data-ar="© 2026 كود نيست. صُنع بحب للمتعلّمين.">© 2026 CodeNest. Built with care for learners.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

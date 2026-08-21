@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design — CodeNest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
+</head>
+<body data-lang="en">
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">{ &lt;/&gt; }</span>
+                <span class="logo-text" data-en="CodeNest" data-ar="كود نيست">CodeNest</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="lessons.html" class="nav-link active" data-en="Lessons" data-ar="الدروس">Lessons</a></li>
+                <li><a href="exercises.html" class="nav-link" data-en="Exercises" data-ar="تمارين">Exercises</a></li>
+                <li><a href="index.html#about" class="nav-link" data-en="About" data-ar="حول">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="lang-toggle" id="langToggle"><span class="lang-active">EN</span><span class="lang-divider">/</span><span class="lang-other">ع</span></button>
+                <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="lesson-layout">
+        <aside class="sidebar">
+            <h4 data-en="Module 02 · CSS" data-ar="الوحدة 02 · CSS">Module 02 · CSS</h4>
+            <ul class="sidebar-list">
+                <li><a href="css-basics.html"><span class="num">07</span><span data-en="What is CSS?" data-ar="ما هو CSS؟">What is CSS?</span></a></li>
+                <li><a href="css-styling.html"><span class="num">10</span><span data-en="Shadows & Effects" data-ar="الظلال والتأثيرات">Shadows & Effects</span></a></li>
+                <li><a href="css-layout.html"><span class="num">12</span><span data-en="Flexbox" data-ar="Flexbox">Flexbox</span></a></li>
+                <li><a href="css-layout.html#grid"><span class="num">13</span><span data-en="CSS Grid" data-ar="CSS Grid">CSS Grid</span></a></li>
+                <li><a href="css-responsive.html" class="active"><span class="num">14</span><span data-en="Responsive Design" data-ar="التصميم المتجاوب">Responsive Design</span></a></li>
+            </ul>
+            <h4 style="margin-top:24px" data-en="Up Next" data-ar="التالي">Up Next</h4>
+            <ul class="sidebar-list">
+                <li><a href="exercises.html"><span class="num">→</span><span data-en="Practice Exercises" data-ar="تمارين تطبيقية">Practice Exercises</span></a></li>
+            </ul>
+        </aside>
+
+        <article class="lesson-content">
+            <header class="lesson-header">
+                <span class="lesson-eyebrow" data-en="MODULE 02 · LESSON 04" data-ar="الوحدة 02 · الدرس 04">MODULE 02 · LESSON 04</span>
+                <h1 class="lesson-title" data-en="Responsive Design" data-ar="التصميم المتجاوب">Responsive Design</h1>
+                <div class="lesson-meta">
+                    <span>⏱ <span data-en="12 min read" data-ar="12 دقيقة قراءة">12 min read</span></span>
+                    <span>📕 <span data-en="Intermediate" data-ar="متوسط">Intermediate</span></span>
+                </div>
+            </header>
+
+            <section class="lesson-section">
+                <p data-en="A responsive site looks great on every screen — phones, tablets, laptops, and 4K monitors. The recipe: a fluid grid, flexible images, and media queries." data-ar="الموقع المتجاوب يبدو رائعاً على كل شاشة — جوّال، لوحي، حاسوب، شاشات 4K. الوصفة: شبكة مرنة، صور مرنة، واستعلامات الوسائط.">A responsive site looks great on every screen — phones, tablets, laptops, and 4K monitors. The recipe: a fluid grid, flexible images, and media queries.</p>
+            </section>
+
+            <section class="lesson-section">
+                <h2 data-en="The Viewport Meta Tag" data-ar="وسم Viewport">The Viewport Meta Tag</h2>
+                <p data-en="Always include this in your &lt;head&gt;. It tells mobile browsers to render the page at the correct width and scale." data-ar="أدرج دائماً هذا الوسم في &lt;head&gt;. يخبر متصفحات الجوّال بعرض الصفحة بالعرض الصحيح.">Always include this in your &lt;head&gt;. It tells mobile browsers to render the page at the correct width and scale.</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">HTML</div>
+<pre><code><span class="hl-tag">&lt;meta</span> <span class="hl-attr">name</span>=<span class="hl-str">"viewport"</span> <span class="hl-attr">content</span>=<span class="hl-str">"width=device-width, initial-scale=1"</span><span class="hl-tag">&gt;</span></code></pre>
+                </div>
+            </section>
+
+            <section class="lesson-section">
+                <h2 data-en="Media Queries" data-ar="استعلامات الوسائط">Media Queries</h2>
+                <p data-en="Media queries apply CSS only when certain conditions are met (usually the screen width). The classic breakpoints:" data-ar="تطبّق استعلامات الوسائط CSS فقط عند تحقق شروط معيّنة (عادة عرض الشاشة). نقاط التوقف الكلاسيكية:">Media queries apply CSS only when certain conditions are met (usually the screen width). The classic breakpoints:</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">CSS — mobile-first approach</div>
+<pre><code><span class="hl-com">/* Base styles — mobile first */</span>
+<span class="hl-sel">.card</span> {
+  <span class="hl-prop">padding</span>: <span class="hl-val">16px</span>;
+  <span class="hl-prop">font-size</span>: <span class="hl-val">0.95rem</span>;
+}
+
+<span class="hl-com">/* Tablet and up */</span>
+<span class="hl-sel">@media (min-width: 768px)</span> {
+  <span class="hl-sel">.card</span> {
+    <span class="hl-prop">padding</span>: <span class="hl-val">24px</span>;
+    <span class="hl-prop">font-size</span>: <span class="hl-val">1rem</span>;
+  }
+}
+
+<span class="hl-com">/* Desktop and up */</span>
+<span class="hl-sel">@media (min-width: 1024px)</span> {
+  <span class="hl-sel">.card</span> {
+    <span class="hl-prop">padding</span>: <span class="hl-val">32px</span>;
+  }
+}</code></pre>
+                </div>
+
+                <div class="callout callout-tip">
+                    <span class="callout-icon">📱</span>
+                    <div class="callout-body">
+                        <strong data-en="Mobile-first" data-ar="الجوّال أولاً">Mobile-first</strong>
+                        <span data-en="Write base styles for mobile, then add complexity for larger screens. The result is faster sites and simpler CSS." data-ar="اكتب الأنماط الأساسية للجوّال، ثم أضف التعقيد للشاشات الأكبر. النتيجة مواقع أسرع وCSS أبسط.">Write base styles for mobile, then add complexity for larger screens. The result is faster sites and simpler CSS.</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="lesson-section">
+                <h2 data-en="Fluid Typography" data-ar="الخطوط المرنة">Fluid Typography</h2>
+                <p data-en="clamp() lets font sizes scale smoothly between a minimum and maximum based on the viewport width — no media queries needed." data-ar="تسمح clamp() لأحجام الخطوط بالتدرّج بسلاسة بين حد أدنى وأقصى حسب عرض الشاشة — بدون استعلامات وسائط.">clamp() lets font sizes scale smoothly between a minimum and maximum based on the viewport width — no media queries needed.</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">CSS</div>
+<pre><code><span class="hl-sel">h1</span> {
+  <span class="hl-com">/* min, fluid, max */</span>
+  <span class="hl-prop">font-size</span>: <span class="hl-val">clamp(2rem, 5vw, 4rem)</span>;
+}</code></pre>
+                </div>
+
+                <p data-en="Resize the browser window on a real page to see this in action — headings will scale smoothly between 2rem and 4rem." data-ar="غيّر حجم نافذة المتصفح في صفحة حقيقية لترى هذا عملياً — العناوين ستتدرّج بسلاسة بين 2rem و 4rem.">Resize the browser window on a real page to see this in action — headings will scale smoothly between 2rem and 4rem.</p>
+            </section>
+
+            <section class="lesson-section">
+                <h2 data-en="Flexible Images" data-ar="الصور المرنة">Flexible Images</h2>
+                <p data-en="Two simple rules prevent images from overflowing their containers:" data-ar="قاعدتان بسيطتان تمنعان الصور من تجاوز حاوياتها:">Two simple rules prevent images from overflowing their containers:</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">CSS</div>
+<pre><code><span class="hl-sel">img</span> {
+  <span class="hl-prop">max-width</span>: <span class="hl-val">100%</span>;
+  <span class="hl-prop">height</span>: <span class="hl-val">auto</span>;
+}</code></pre>
+                </div>
+            </section>
+
+            <section class="lesson-section">
+                <h2 data-en="Container Queries (modern)" data-ar="استعلامات الحاوية (حديث)">Container Queries (modern)</h2>
+                <p data-en="Container queries style elements based on their parent's size — not the viewport. Great for reusable components." data-ar="تنسّق استعلامات الحاوية العناصر بناءً على حجم الأب — وليس الشاشة. رائعة للمكوّنات القابلة لإعادة الاستخدام.">Container queries style elements based on their parent's size — not the viewport. Great for reusable components.</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">CSS</div>
+<pre><code><span class="hl-sel">.card-wrapper</span> {
+  <span class="hl-prop">container-type</span>: <span class="hl-val">inline-size</span>;
+}
+
+<span class="hl-sel">@container (min-width: 400px)</span> {
+  <span class="hl-sel">.card</span> {
+    <span class="hl-prop">flex-direction</span>: <span class="hl-val">row</span>;
+  }
+}</code></pre>
+                </div>
+            </section>
+
+            <section class="lesson-section">
+                <h2 data-en="Recap" data-ar="ملخص">Recap</h2>
+                <ul>
+                    <li data-en="Always include the viewport meta tag." data-ar="أدرج دائماً وسم viewport.">Always include the viewport meta tag.</li>
+                    <li data-en="Mobile-first: base styles for mobile, add for larger screens." data-ar="الجوّال أولاً: الأنماط الأساسية للجوّال، ثم أضف للشاشات الأكبر.">Mobile-first: base styles for mobile, add for larger screens.</li>
+                    <li data-en="clamp() for fluid typography; flex/grid for fluid layouts." data-ar="clamp() للخطوط المرنة؛ flex/grid للتخطيطات المرنة.">clamp() for fluid typography; flex/grid for fluid layouts.</li>
+                    <li data-en="Test on real devices — emulators can lie." data-ar="اختبر على أجهزة حقيقية — المحاكيات قد تخطئ.">Test on real devices — emulators can lie.</li>
+                </ul>
+            </section>
+
+            <nav class="lesson-nav">
+                <a href="css-layout.html" class="prev">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <span data-en="Previous: Flexbox & Grid" data-ar="السابق: Flexbox و Grid">Previous: Flexbox & Grid</span>
+                </a>
+                <a href="exercises.html" class="next">
+                    <span data-en="Practice with Exercises" data-ar="تدرّب مع التمارين">Practice with Exercises</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+            </nav>
+        </article>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="nav-logo"><span class="logo-icon">{ &lt;/&gt; }</span><span class="logo-text" data-en="CodeNest" data-ar="كود نيست">CodeNest</span></div>
+                <p data-en="A friendly home for beginners learning HTML & CSS." data-ar="مكان ودود للمبتدئين لتعلّم HTML و CSS.">A friendly home for beginners learning HTML & CSS.</p>
+            </div>
+            <div><h4 data-en="Learn" data-ar="تعلّم">Learn</h4><ul><li><a href="html-basics.html" data-en="HTML Basics" data-ar="أساسيات HTML">HTML Basics</a></li><li><a href="css-basics.html" data-en="CSS Basics" data-ar="أساسيات CSS">CSS Basics</a></li><li><a href="css-layout.html" data-en="Layout" data-ar="التخطيط">Layout</a></li></ul></div>
+            <div><h4 data-en="Practice" data-ar="تدرّب">Practice</h4><ul><li><a href="exercises.html" data-en="Exercises" data-ar="تمارين">Exercises</a></li></ul></div>
+            <div><h4 data-en="Resources" data-ar="موارد">Resources</h4><ul><li><a href="lessons.html" data-en="All Lessons" data-ar="كل الدروس">All Lessons</a></li></ul></div>
+        </div>
+        <div class="footer-bottom container">
+            <p data-en="© 2026 CodeNest. Built with care for learners." data-ar="© 2026 كود نيست. صُنع بحب للمتعلّمين.">© 2026 CodeNest. Built with care for learners.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Basics — CodeNest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
+</head>
+<body data-lang="en">
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">{ &lt;/&gt; }</span>
+                <span class="logo-text" data-en="CodeNest" data-ar="كود نيست">CodeNest</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="lessons.html" class="nav-link active" data-en="Lessons" data-ar="الدروس">Lessons</a></li>
+                <li><a href="exercises.html" class="nav-link" data-en="Exercises" data-ar="تمارين">Exercises</a></li>
+                <li><a href="index.html#about" class="nav-link" data-en="About" data-ar="حول">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="lang-toggle" id="langToggle"><span class="lang-active">EN</span><span class="lang-divider">/</span><span class="lang-other">ع</span></button>
+                <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="lesson-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h4 data-en="Module 01 · HTML" data-ar="الوحدة 01 · HTML">Module 01 · HTML</h4>
+            <ul class="sidebar-list">
+                <li><a href="html-basics.html" class="active"><span class="num">01</span><span data-en="What is HTML?" data-ar="ما هو HTML؟">What is HTML?</span></a></li>
+                <li><a href="html-basics.html#structure"><span class="num">02</span><span data-en="Document Structure" data-ar="بنية المستند">Document Structure</span></a></li>
+                <li><a href="html-basics.html#text"><span class="num">03</span><span data-en="Text & Headings" data-ar="النص والعناوين">Text & Headings</span></a></li>
+                <li><a href="html-basics.html#links"><span class="num">04</span><span data-en="Links & Images" data-ar="الروابط والصور">Links & Images</span></a></li>
+                <li><a href="html-basics.html#lists"><span class="num">05</span><span data-en="Lists & Tables" data-ar="القوائم والجداول">Lists & Tables</span></a></li>
+                <li><a href="html-basics.html#forms"><span class="num">06</span><span data-en="Forms & Inputs" data-ar="النماذج والحقول">Forms & Inputs</span></a></li>
+            </ul>
+            <h4 style="margin-top:24px" data-en="Up Next" data-ar="التالي">Up Next</h4>
+            <ul class="sidebar-list">
+                <li><a href="css-basics.html"><span class="num">07</span><span data-en="CSS Basics" data-ar="أساسيات CSS">CSS Basics</span></a></li>
+            </ul>
+        </aside>
+
+        <!-- Main -->
+        <article class="lesson-content">
+            <header class="lesson-header">
+                <span class="lesson-eyebrow" data-en="MODULE 01 · LESSON 01" data-ar="الوحدة 01 · الدرس 01">MODULE 01 · LESSON 01</span>
+                <h1 class="lesson-title" data-en="What is HTML?" data-ar="ما هو HTML؟">What is HTML?</h1>
+                <div class="lesson-meta">
+                    <span>⏱ <span data-en="8 min read" data-ar="8 دقائق قراءة">8 min read</span></span>
+                    <span>📗 <span data-en="Beginner" data-ar="مبتدئ">Beginner</span></span>
+                    <span>🎯 <span data-en="6 lessons in module" data-ar="6 دروس في الوحدة">6 lessons in module</span></span>
+                </div>
+            </header>
+
+            <!-- Intro -->
+            <section class="lesson-section">
+                <p data-en="HTML (HyperText Markup Language) is the backbone of every web page. It's a simple language that uses tags to describe the structure and meaning of content. Browsers read HTML and turn it into the pages you see every day." data-ar="HTML (لغة ترميز النص التشعبي) هي العمود الفقري لكل صفحة ويب. هي لغة بسيطة تستخدم الوسوم لوصف بنية المحتوى ومعناه. المتصفح يقرأ HTML ويحوّله إلى الصفحات التي تراها يومياً.">HTML (HyperText Markup Language) is the backbone of every web page. It's a simple language that uses <strong>tags</strong> to describe the structure and meaning of content. Browsers read HTML and turn it into the pages you see every day.</p>
+
+                <div class="callout callout-info">
+                    <span class="callout-icon">�</span>
+                    <div class="callout-body">
+                        <strong data-en="Think of HTML like a document outline" data-ar="تخيّل HTML كمخطط لمستند">Think of HTML like a document outline</strong>
+                        <span data-en="Headings, paragraphs, images — each has a tag that tells the browser what role it plays." data-ar="العناوين، الفقرات، الصور — لكل منها وسم يخبر المتصفح بدوره.">Headings, paragraphs, images — each has a tag that tells the browser what role it plays.</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Document Structure -->
+            <section class="lesson-section" id="structure">
+                <h2 data-en="Document Structure" data-ar="بنية المستند">Document Structure</h2>
+                <p data-en="Every HTML page follows the same basic skeleton. Here's the minimum you need:" data-ar="كل صفحة HTML تتبع الهيكل الأساسي نفسه. إليك الحد الأدنى الذي تحتاجه:">Every HTML page follows the same basic skeleton. Here's the minimum you need:</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">index.html</div>
+<pre><code><span class="hl-tag">&lt;!DOCTYPE html&gt;</span>
+<span class="hl-tag">&lt;html</span> <span class="hl-attr">lang</span>=<span class="hl-str">"en"</span><span class="hl-tag">&gt;</span>
+  <span class="hl-tag">&lt;head&gt;</span>
+    <span class="hl-tag">&lt;meta</span> <span class="hl-attr">charset</span>=<span class="hl-str">"UTF-8"</span><span class="hl-tag">&gt;</span>
+    <span class="hl-tag">&lt;title&gt;</span><span class="hl-val">My Page</span><span class="hl-tag">&lt;/title&gt;</span>
+  <span class="hl-tag">&lt;/head&gt;</span>
+  <span class="hl-tag">&lt;body&gt;</span>
+    <span class="hl-com">&lt;!-- Content goes here --&gt;</span>
+  <span class="hl-tag">&lt;/body&gt;</span>
+<span class="hl-tag">&lt;/html&gt;</span></code></pre>
+                </div>
+
+                <ul>
+                    <li><strong>&lt;!DOCTYPE html&gt;</strong> — <span data-en="Tells the browser this is an HTML5 document" data-ar="يخبر المتصفح أن هذا مستند HTML5">Tells the browser this is an HTML5 document</span></li>
+                    <li><strong>&lt;html&gt;</strong> — <span data-en="The root element that wraps everything" data-ar="العنصر الجذر الذي يغلّف كل شيء">The root element that wraps everything</span></li>
+                    <li><strong>&lt;head&gt;</strong> — <span data-en="Metadata: title, character set, links to CSS" data-ar="البيانات الوصفية: العنوان، ترميز الأحرف، روابط CSS">Metadata: title, character set, links to CSS</span></li>
+                    <li><strong>&lt;body&gt;</strong> — <span data-en="All visible page content lives here" data-ar="كل المحتوى المرئي للصفحة يعيش هنا">All visible page content lives here</span></li>
+                </ul>
+            </section>
+
+            <!-- Text & Headings -->
+            <section class="lesson-section" id="text">
+                <h2 data-en="Text & Headings" data-ar="النص والعناوين">Text & Headings</h2>
+                <p data-en="HTML gives you six levels of headings and a paragraph tag for body text. Headings aren't just for styling — they tell search engines and screen readers how your content is organized." data-ar="يمنحك HTML ست مستويات من العناوين ووسم فقرة للنص. العناوين ليست مجرد تنسيق — بل تخبر محرّكات البحث وقارئات الشاشة بكيفية تنظيم المحتوى.">HTML gives you six levels of headings and a paragraph tag for body text. Headings aren't just for styling — they tell search engines and screen readers how your content is organized.</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">HTML</div>
+<pre><code><span class="hl-tag">&lt;h1&gt;</span><span class="hl-val">Main Title</span><span class="hl-tag">&lt;/h1&gt;</span>
+<span class="hl-tag">&lt;h2&gt;</span><span class="hl-val">Section</span><span class="hl-tag">&lt;/h2&gt;</span>
+<span class="hl-tag">&lt;h3&gt;</span><span class="hl-val">Sub-section</span><span class="hl-tag">&lt;/h3&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span><span class="hl-val">This is a paragraph of text.</span><span class="hl-tag">&lt;/p&gt;</span>
+<span class="hl-tag">&lt;p&gt;</span>
+  <span class="hl-val">You can use </span><span class="hl-tag">&lt;strong&gt;</span><span class="hl-val">bold</span><span class="hl-tag">&lt;/strong&gt;</span><span class="hl-val"> and </span>
+  <span class="hl-tag">&lt;em&gt;</span><span class="hl-val">italic</span><span class="hl-tag">&lt;/em&gt;</span><span class="hl-val"> for emphasis.
+</span><span class="hl-tag">&lt;/p&gt;</span></code></pre>
+                </div>
+
+                <div class="preview-box">
+                    <span class="preview-label" data-en="👁 Preview" data-ar="👁 معاينة">👁 Preview</span>
+                    <h1 style="font-size:1.8rem;font-weight:800;margin-bottom:8px">Main Title</h1>
+                    <h2 style="font-size:1.4rem;font-weight:700;margin-bottom:6px">Section</h2>
+                    <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:8px">Sub-section</h3>
+                    <p style="margin-bottom:6px">This is a paragraph of text.</p>
+                    <p>You can use <strong>bold</strong> and <em>italic</em> for emphasis.</p>
+                </div>
+
+                <div class="callout callout-tip">
+                    <span class="callout-icon">✅</span>
+                    <div class="callout-body">
+                        <strong data-en="Best practice" data-ar="أفضل ممارسة">Best practice</strong>
+                        <span data-en="Use only one &lt;h1&gt; per page. Headings should follow a logical order — don't skip levels." data-ar="استخدم &lt;h1&gt; واحد فقط في الصفحة. يجب أن تتابع العناوين ترتيباً منطقياً — لا تتجاوز المستويات.">Use only one &lt;h1&gt; per page. Headings should follow a logical order — don't skip levels.</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Links & Images -->
+            <section class="lesson-section" id="links">
+                <h2 data-en="Links & Images" data-ar="الروابط والصور">Links & Images</h2>
+                <p data-en="Links connect pages; images bring content to life. Both use attributes — extra information inside the opening tag." data-ar="الروابط تربط الصفحات؛ والصور تُحيي المحتوى. كلاهما يستخدم الخصائص — معلومات إضافية داخل وسم الفتح.">Links connect pages; images bring content to life. Both use attributes — extra information inside the opening tag.</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">HTML</div>
+<pre><code><span class="hl-tag">&lt;a</span> <span class="hl-attr">href</span>=<span class="hl-str">"https://example.com"</span><span class="hl-tag">&gt;</span><span class="hl-val">Visit Example</span><span class="hl-tag">&lt;/a&gt;</span>
+
+<span class="hl-tag">&lt;a</span> <span class="hl-attr">href</span>=<span class="hl-str">"about.html"</span><span class="hl-tag">&gt;</span><span class="hl-val">About page</span><span class="hl-tag">&lt;/a&gt;</span>
+
+<span class="hl-tag">&lt;img</span> <span class="hl-attr">src</span>=<span class="hl-str">"photo.jpg"</span> <span class="hl-attr">alt</span>=<span class="hl-str">"A description"</span><span class="hl-tag">&gt;</span></code></pre>
+                </div>
+
+                <ul>
+                    <li><strong>href</strong> — <span data-en="the destination URL" data-ar="عنوان الوجهة">the destination URL</span></li>
+                    <li><strong>src</strong> — <span data-en="the image source file" data-ar="ملف مصدر الصورة">the image source file</span></li>
+                    <li><strong>alt</strong> — <span data-en="alternative text shown if the image fails and read by screen readers" data-ar="نص بديل يظهر إذا فشلت الصورة ويقرأه قارئ الشاشة">alternative text shown if the image fails and read by screen readers</span></li>
+                </ul>
+            </section>
+
+            <!-- Lists & Tables -->
+            <section class="lesson-section" id="lists">
+                <h2 data-en="Lists & Tables" data-ar="القوائم والجداول">Lists & Tables</h2>
+                <p data-en="Three kinds of lists for different situations, and tables for tabular data." data-ar="ثلاثة أنواع من القوائم لمواقف مختلفة، وجداول للبيانات الجدولية.">Three kinds of lists for different situations, and tables for tabular data.</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">HTML</div>
+<pre><code><span class="hl-com">&lt;!-- Unordered list --&gt;</span>
+<span class="hl-tag">&lt;ul&gt;</span>
+  <span class="hl-tag">&lt;li&gt;</span><span class="hl-val">Coffee</span><span class="hl-tag">&lt;/li&gt;</span>
+  <span class="hl-tag">&lt;li&gt;</span><span class="hl-val">Tea</span><span class="hl-tag">&lt;/li&gt;</span>
+<span class="hl-tag">&lt;/ul&gt;</span>
+
+<span class="hl-com">&lt;!-- Ordered list --&gt;</span>
+<span class="hl-tag">&lt;ol&gt;</span>
+  <span class="hl-tag">&lt;li&gt;</span><span class="hl-val">Wake up</span><span class="hl-tag">&lt;/li&gt;</span>
+  <span class="hl-tag">&lt;li&gt;</span><span class="hl-val">Code</span><span class="hl-tag">&lt;/li&gt;</span>
+<span class="hl-tag">&lt;/ol&gt;</span>
+
+<span class="hl-com">&lt;!-- Table --&gt;</span>
+<span class="hl-tag">&lt;table&gt;</span>
+  <span class="hl-tag">&lt;tr&gt;</span><span class="hl-tag">&lt;th&gt;</span><span class="hl-val">Name</span><span class="hl-tag">&lt;/th&gt;</span><span class="hl-tag">&lt;th&gt;</span><span class="hl-val">Age</span><span class="hl-tag">&lt;/th&gt;</span><span class="hl-tag">&lt;/tr&gt;</span>
+  <span class="hl-tag">&lt;tr&gt;</span><span class="hl-tag">&lt;td&gt;</span><span class="hl-val">Ali</span><span class="hl-tag">&lt;/td&gt;</span><span class="hl-tag">&lt;td&gt;</span><span class="hl-val">25</span><span class="hl-tag">&lt;/td&gt;</span><span class="hl-tag">&lt;/tr&gt;</span>
+<span class="hl-tag">&lt;/table&gt;</span></code></pre>
+                </div>
+            </section>
+
+            <!-- Forms & Inputs -->
+            <section class="lesson-section" id="forms">
+                <h2 data-en="Forms & Inputs" data-ar="النماذج والحقول">Forms & Inputs</h2>
+                <p data-en="Forms collect user input — text, choices, files, and buttons. Every interactive site you use is built on forms." data-ar="النماذج تجمع مدخلات المستخدم — النصوص، الخيارات، الملفات، والأزرار. كل موقع تفاعلي تستخدمه مبني على النماذج.">Forms collect user input — text, choices, files, and buttons. Every interactive site you use is built on forms.</p>
+
+                <div class="code-block">
+                    <div class="code-block-header">HTML</div>
+<pre><code><span class="hl-tag">&lt;form&gt;</span>
+  <span class="hl-tag">&lt;label</span> <span class="hl-attr">for</span>=<span class="hl-str">"name"</span><span class="hl-tag">&gt;</span><span class="hl-val">Name</span><span class="hl-tag">&lt;/label&gt;</span>
+  <span class="hl-tag">&lt;input</span> <span class="hl-attr">type</span>=<span class="hl-str">"text"</span> <span class="hl-attr">id</span>=<span class="hl-str">"name"</span> <span class="hl-attr">placeholder</span>=<span class="hl-str">"Your name"</span><span class="hl-tag">&gt;</span>
+
+  <span class="hl-tag">&lt;label</span> <span class="hl-attr">for</span>=<span class="hl-str">"email"</span><span class="hl-tag">&gt;</span><span class="hl-val">Email</span><span class="hl-tag">&lt;/label&gt;</span>
+  <span class="hl-tag">&lt;input</span> <span class="hl-attr">type</span>=<span class="hl-str">"email"</span> <span class="hl-attr">id</span>=<span class="hl-str">"email"</span><span class="hl-tag">&gt;</span>
+
+  <span class="hl-tag">&lt;button</span> <span class="hl-attr">type</span>=<span class="hl-str">"submit"</span><span class="hl-tag">&gt;</span><span class="hl-val">Send</span><span class="hl-tag">&lt;/button&gt;</span>
+<span class="hl-tag">&lt;/form&gt;</span></code></pre>
+                </div>
+
+                <div class="preview-box">
+                    <span class="preview-label" data-en="👁 Preview" data-ar="👁 معاينة">👁 Preview</span>
+                    <form style="display:grid;gap:12px;max-width:340px">
+                        <label style="font-weight:600">Name</label>
+                        <input type="text" placeholder="Your name" style="padding:10px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg);color:var(--text);font:inherit">
+                        <label style="font-weight:600">Email</label>
+                        <input type="email" style="padding:10px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg);color:var(--text);font:inherit">
+                        <button type="button" class="demo-button" style="border:none;cursor:pointer">Send</button>
+                    </form>
+                </div>
+
+                <div class="callout callout-warn">
+                    <span class="callout-icon">⚠️</span>
+                    <div class="callout-body">
+                        <strong data-en="Don't forget labels" data-ar="لا تنسَ التسميات">Don't forget labels</strong>
+                        <span data-en="Always pair inputs with &lt;label&gt; for accessibility and a better user experience." data-ar="اربط دائماً الحقول بـ &lt;label&gt; لإمكانية الوصول وتجربة أفضل للمستخدم.">Always pair inputs with &lt;label&gt; for accessibility and a better user experience.</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recap -->
+            <section class="lesson-section">
+                <h2 data-en="Recap" data-ar="ملخص">Recap</h2>
+                <ul>
+                    <li data-en="HTML uses tags to describe the structure of content." data-ar="تستخدم HTML الوسوم لوصف بنية المحتوى.">HTML uses tags to describe the structure of content.</li>
+                    <li data-en="Every page needs doctype, html, head, and body." data-ar="كل صفحة تحتاج doctype و html و head و body.">Every page needs doctype, html, head, and body.</li>
+                    <li data-en="Use semantic tags (&lt;h1&gt;, &lt;p&gt;, &lt;ul&gt;) over generic &lt;div&gt;." data-ar="استخدم الوسوم الدلالية بدلاً من &lt;div&gt; العام.">Use semantic tags (&lt;h1&gt;, &lt;p&gt;, &lt;ul&gt;) over generic &lt;div&gt;.</li>
+                    <li data-en="Always include alt text on images." data-ar="أضف دائماً النص البديل للصور.">Always include alt text on images.</li>
+                </ul>
+            </section>
+
+            <!-- Lesson nav -->
+            <nav class="lesson-nav">
+                <a href="lessons.html" class="prev">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <span data-en="All Lessons" data-ar="كل الدروس">All Lessons</span>
+                </a>
+                <a href="css-basics.html" class="next">
+                    <span data-en="Next: CSS Basics" data-ar="التالي: أساسيات CSS">Next: CSS Basics</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+            </nav>
+        </article>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="nav-logo"><span class="logo-icon">{ &lt;/&gt; }</span><span class="logo-text" data-en="CodeNest" data-ar="كود نيست">CodeNest</span></div>
+                <p data-en="A friendly home for beginners learning HTML & CSS." data-ar="مكان ودود للمبتدئين لتعلّم HTML و CSS.">A friendly home for beginners learning HTML & CSS.</p>
+            </div>
+            <div><h4 data-en="Learn" data-ar="تعلّم">Learn</h4><ul><li><a href="html-basics.html" data-en="HTML Basics" data-ar="أساسيات HTML">HTML Basics</a></li><li><a href="css-basics.html" data-en="CSS Basics" data-ar="أساسيات CSS">CSS Basics</a></li><li><a href="css-layout.html" data-en="Layout" data-ar="التخطيط">Layout</a></li></ul></div>
+            <div><h4 data-en="Practice" data-ar="تدرّب">Practice</h4><ul><li><a href="exercises.html" data-en="Exercises" data-ar="تمارين">Exercises</a></li></ul></div>
+            <div><h4 data-en="Resources" data-ar="موارد">Resources</h4><ul><li><a href="lessons.html" data-en="All Lessons" data-ar="كل الدروس">All Lessons</a></li></ul></div>
+        </div>
+        <div class="footer-bottom container">
+            <p data-en="© 2026 CodeNest. Built with care for learners." data-ar="© 2026 كود نيست. صُنع بحب للمتعلّمين.">© 2026 CodeNest. Built with care for learners.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
